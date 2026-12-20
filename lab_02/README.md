@@ -5,27 +5,6 @@
 **Язык:** Python 3  
 **Исходные данные:** β = −0.14; N = 80; газ CO; T₀ = 3000 K; p₀ = 2 атм; Tᵥ₀ = 300 K.
 
-## Состав проекта
-
-```text
-variant3_lab02/
-├── README.md
-├── code/
-│   └── run_all.py
-├── figs/
-│   ├── fig01_blasius_profiles.png
-│   ├── fig02_shooting_iterations.png
-│   ├── fig03_shooting_errors.png
-│   ├── fig04_falkner_skan.png
-│   ├── fig05_fs_basin.png
-│   ├── fig06_fd_convergence.png
-│   ├── fig07_spectrum.png
-│   ├── fig10_relaxation.png
-│   ├── fig10_relaxation_lambda.png
-│   ├── fig11_sdirk2_region.png
-│   └── fig12_lt_sawtooth.png
-└── results/
-    └── summary.txt
 ```
 
 ## Запуск
